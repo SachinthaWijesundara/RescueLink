@@ -7,6 +7,7 @@ public class Reporter extends Person {
         super(name, number);
     }
 
+    @Override
     public String getRole() {
         return "Reporter";
     }

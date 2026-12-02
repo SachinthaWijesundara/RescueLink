@@ -7,7 +7,7 @@ public class Location {
     private final RiskLevel riskLevel;
 
     public Location(String address, RiskLevel riskLevel) throws MissingLocationException {
-        if (address == null || address.isEmpty()) {
+        if (address == null || address.isBlank()) {
             throw new MissingLocationException("Location is required! ");
         }
         this.address = address;
