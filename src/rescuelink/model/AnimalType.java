@@ -7,8 +7,7 @@ public enum AnimalType {
     REPTILE,
     MAMMAL;
 
-    public AnimalType fromString(String animalType) throws InvalidAnimalTypeException {
-
+    public static  AnimalType fromString(String animalType) throws InvalidAnimalTypeException {
         try {
             return AnimalType.valueOf(animalType.toUpperCase().strip());
         }catch (IllegalArgumentException | NullPointerException e) {

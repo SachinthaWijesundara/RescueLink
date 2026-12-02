@@ -9,7 +9,7 @@ public class Mammal extends Animal {
         this.large = large;
     }
 
-    public boolean large(){
+    public boolean isLarge(){
         return large;
     }
 
@@ -19,7 +19,7 @@ public class Mammal extends Animal {
     }
 
     @Override
-    public int riskFactor() {
+    public int getRiskFactor() {
         return large? 10:5; //Larger Animals are harder to handle and more prone to Risk
     }
 }

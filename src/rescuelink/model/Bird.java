@@ -19,7 +19,7 @@ public class Bird extends Animal {
     }
 
     @Override
-    public int riskFactor(){
+    public int getRiskFactor(){
         return canFly? 0:5; //Animals who cannot fly are more risked
     }
 }

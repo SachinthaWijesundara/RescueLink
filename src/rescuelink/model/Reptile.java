@@ -18,7 +18,7 @@ public class Reptile extends Animal {
     }
 
     @Override
-    public int riskFactor() {
+    public int getRiskFactor() {
         return venomous ? 15 : 5;
     }
 

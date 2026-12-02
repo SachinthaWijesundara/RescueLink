@@ -29,7 +29,7 @@ public abstract class StaffMember extends Person{
 
     @Override
     public String getRole() {
-        return "Staff";
+        return getStaffPosition();
     }
 
 }

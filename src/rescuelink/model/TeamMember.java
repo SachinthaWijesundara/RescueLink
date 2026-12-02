@@ -4,8 +4,8 @@ public class TeamMember extends StaffMember {
 
     private final String teamStat; //Position inside a team
 
-    public TeamMember(String staffId, String Name, String Contact, String nic, String teamStat) {
-        super(staffId, Name, Contact, nic);
+    public TeamMember(String staffId, String name, String contact, String nic, String teamStat) {
+        super(staffId, name, contact, nic);
         this.teamStat = teamStat;
     }
 

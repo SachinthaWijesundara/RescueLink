@@ -14,7 +14,7 @@ public abstract class Animal {
 
     public abstract AnimalType getAnimalType();
 
-    public abstract int riskFactor();
+    public abstract int getRiskFactor();
 
     @Override
     public String toString() {

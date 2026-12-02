@@ -22,6 +22,6 @@ public abstract class Person {
 
     @Override
     public String toString() {
-        return "Person(" + getRole()+  ')';
+        return getName() + '(' + getRole()+  ')';
     }
 }
